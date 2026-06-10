@@ -1,4 +1,9 @@
 header{
-    background-color: #9f54be;
-    color: #d8d8d8;
+    background-color: #ff0000;
+    color: #000000;
+}
+
+main{
+    background-color: beige;
+    color: aquamarine;
 }
